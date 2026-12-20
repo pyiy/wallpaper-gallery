@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-20T08:57:18.286Z",
+  "exportedAt": "2026-12-20T20:39:13.588Z",
   "periodStartedAt": "2026-12-20T08:53:48.216505+00:00",
-  "weekStart": "2026-12-14",
+  "weekStart": "2026-12-21",
   "monthStart": "2026-12-01",
-  "rowCount": 652,
+  "rowCount": 658,
   "items": [
     {
       "asset_key": "avatar:path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E5%8D%A1%E9%80%9A%E7%AE%80%E7%AC%94%E7%94%BB/%E5%91%86%E8%90%8C%E5%B0%91%E5%A5%B3_%E7%8C%AB%E8%80%B3%E5%A4%B4%E5%A5%97.png",
@@ -178,6 +178,19 @@
     {
       "asset_key": "avatar:path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E5%8D%A1%E9%80%9A%E7%AE%80%E7%AC%94%E7%94%BB/640%20(5).png",
       "image_id": "path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E5%8D%A1%E9%80%9A%E7%AE%80%E7%AC%94%E7%94%BB/640%20(5).png",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "avatar:path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E5%8D%A1%E9%80%9A%E7%AE%80%E7%AC%94%E7%94%BB/640%20(6).jpg",
+      "image_id": "path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E5%8D%A1%E9%80%9A%E7%AE%80%E7%AC%94%E7%94%BB/640%20(6).jpg",
       "legacy_ambiguous": false,
       "views": 0,
       "downloads": 0,
@@ -2347,6 +2360,19 @@
       "month_downloads": 0
     },
     {
+      "asset_key": "avatar:path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E7%94%9C%E5%A6%B9/640%20(1).jpg",
+      "image_id": "path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E7%94%9C%E5%A6%B9/640%20(1).jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
       "asset_key": "avatar:path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E7%94%9C%E5%A6%B9/640.jpg",
       "image_id": "path:/wallpaper/avatar/%E4%BA%BA%E5%83%8F/%E7%94%9C%E5%A6%B9/640.jpg",
       "legacy_ambiguous": false,
@@ -3610,6 +3636,45 @@
     {
       "asset_key": "avatar:path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC/640%20(14).jpg",
       "image_id": "path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC/640%20(14).jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "avatar:path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC/640%20(2).jpg",
+      "image_id": "path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC/640%20(2).jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "avatar:path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC/640%20(3).jpg",
+      "image_id": "path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC/640%20(3).jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "avatar:path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC/640%20(5).jpg",
+      "image_id": "path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC/640%20(5).jpg",
       "legacy_ambiguous": false,
       "views": 0,
       "downloads": 0,
@@ -5378,6 +5443,19 @@
     {
       "asset_key": "avatar:path:/wallpaper/avatar/%E6%8F%92%E7%94%BB/%E4%BA%8C%E6%AC%A1%E5%85%83/640%20(3).jpg",
       "image_id": "path:/wallpaper/avatar/%E6%8F%92%E7%94%BB/%E4%BA%8C%E6%AC%A1%E5%85%83/640%20(3).jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "avatar:path:/wallpaper/avatar/%E6%8F%92%E7%94%BB/%E4%BA%8C%E6%AC%A1%E5%85%83/640%20(4).jpg",
+      "image_id": "path:/wallpaper/avatar/%E6%8F%92%E7%94%BB/%E4%BA%8C%E6%AC%A1%E5%85%83/640%20(4).jpg",
       "legacy_ambiguous": false,
       "views": 0,
       "downloads": 0,
