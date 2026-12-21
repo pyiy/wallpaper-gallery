@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T20:39:28.263Z",
+  "generatedAt": "2026-12-21T23:44:36.421Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-21T20:39:28.263Z",
+  "windowStart": "2026-09-22T23:44:36.421Z",
   "series": "mobile",
-  "total": 386,
+  "total": 400,
   "tags": [
     {
       "tag": "人像",
-      "score": 30.085814,
+      "score": 29.311454,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 109,
@@ -41,7 +41,7 @@
     },
     {
       "tag": "清新",
-      "score": 11.988575,
+      "score": 11.680008,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 51,
@@ -74,7 +74,7 @@
     },
     {
       "tag": "魅力",
-      "score": 8.226387,
+      "score": 8.014653,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 34,
@@ -107,7 +107,7 @@
     },
     {
       "tag": "长发",
-      "score": 7.451591,
+      "score": 7.259799,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 27,
@@ -140,7 +140,7 @@
     },
     {
       "tag": "风景",
-      "score": 5.219537,
+      "score": 5.085195,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 16,
@@ -172,8 +172,107 @@
       ]
     },
     {
+      "tag": "雷电将军",
+      "score": 4.927202,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 5,
+      "latestCreatedAt": "2026-12-21T08:30:30.906Z",
+      "series": [
+        "mobile"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._0.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._1.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._2.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._3.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._4.webp",
+          "cdnTag": "v1.5.69"
+        }
+      ]
+    },
+    {
+      "tag": "游戏",
+      "score": 4.927202,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 5,
+      "latestCreatedAt": "2026-12-21T08:30:30.906Z",
+      "series": [
+        "mobile"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._0.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._1.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._2.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._3.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._4.webp",
+          "cdnTag": "v1.5.69"
+        }
+      ]
+    },
+    {
+      "tag": "原神",
+      "score": 4.927202,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 5,
+      "latestCreatedAt": "2026-12-21T08:30:30.906Z",
+      "series": [
+        "mobile"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._0.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._1.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._2.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._3.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._4.webp",
+          "cdnTag": "v1.5.69"
+        }
+      ]
+    },
+    {
       "tag": "插画",
-      "score": 4.894717,
+      "score": 4.768735,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 17,
@@ -206,7 +305,7 @@
     },
     {
       "tag": "阳光",
-      "score": 4.727625,
+      "score": 4.605944,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 24,
@@ -239,7 +338,7 @@
     },
     {
       "tag": "氛围感",
-      "score": 4.177159,
+      "score": 4.069646,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 11,
@@ -272,7 +371,7 @@
     },
     {
       "tag": "优雅",
-      "score": 3.93938,
+      "score": 3.837986,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 19,
@@ -305,7 +404,7 @@
     },
     {
       "tag": "明星",
-      "score": 3.856178,
+      "score": 3.756926,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -338,7 +437,7 @@
     },
     {
       "tag": "动漫",
-      "score": 3.311776,
+      "score": 3.226536,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 17,
@@ -371,7 +470,7 @@
     },
     {
       "tag": "治愈系",
-      "score": 3.203422,
+      "score": 3.120971,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -403,8 +502,41 @@
       ]
     },
     {
+      "tag": "二次元",
+      "score": 3.110026,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 8,
+      "latestCreatedAt": "2026-12-21T08:30:30.906Z",
+      "series": [
+        "mobile"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._0.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._1.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091654_921.webp",
+          "cdnTag": "v1.4.64"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091812_486.webp",
+          "cdnTag": "v1.4.64"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092333_289.webp",
+          "cdnTag": "v1.4.64"
+        }
+      ]
+    },
+    {
       "tag": "花卉",
-      "score": 3.135333,
+      "score": 3.054634,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -437,7 +569,7 @@
     },
     {
       "tag": "夏日",
-      "score": 2.726889,
+      "score": 2.656703,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 14,
@@ -470,7 +602,7 @@
     },
     {
       "tag": "夜晚",
-      "score": 2.543646,
+      "score": 2.478177,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 13,
@@ -503,7 +635,7 @@
     },
     {
       "tag": "萌宠",
-      "score": 2.5416,
+      "score": 2.476184,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -536,7 +668,7 @@
     },
     {
       "tag": "黑色蕾丝",
-      "score": 2.361639,
+      "score": 2.300854,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 6,
@@ -568,8 +700,62 @@
       ]
     },
     {
+      "tag": "紫发紫瞳",
+      "score": 1.970881,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 2,
+      "latestCreatedAt": "2026-12-21T08:30:30.906Z",
+      "series": [
+        "mobile"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._3.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._4.webp",
+          "cdnTag": "v1.5.69"
+        }
+      ]
+    },
+    {
+      "tag": "黑丝",
+      "score": 1.954786,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 6,
+      "latestCreatedAt": "2026-12-21T08:30:30.906Z",
+      "series": [
+        "mobile"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/mobile/游戏/原神/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._3.webp",
+          "cdnTag": "v1.5.69"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/人像/魅力/%E4%BA%BA%E5%83%8F-%E5%86%B7%E8%89%B3-%E5%BE%A1%E5%A7%90.webp",
+          "cdnTag": "v1.4.67"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/人像/魅力/%E4%BB%B0%E8%A7%92-%E5%A5%B3%E7%94%9F-%E7%81%B0%E8%89%B2%E7%9F%AD%E8%A3%A4.webp",
+          "cdnTag": "v1.4.67"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092754_366.webp",
+          "cdnTag": "v1.4.64"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092814_436.webp",
+          "cdnTag": "v1.4.64"
+        }
+      ]
+    },
+    {
       "tag": "可爱",
-      "score": 1.948198,
+      "score": 1.898055,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 10,
@@ -602,7 +788,7 @@
     },
     {
       "tag": "清新人像",
-      "score": 1.912142,
+      "score": 1.862927,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -635,7 +821,7 @@
     },
     {
       "tag": "樱花",
-      "score": 1.88963,
+      "score": 1.840994,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -668,7 +854,7 @@
     },
     {
       "tag": "自然光",
-      "score": 1.875025,
+      "score": 1.826765,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -701,7 +887,7 @@
     },
     {
       "tag": "微笑",
-      "score": 1.842364,
+      "score": 1.794944,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -734,7 +920,7 @@
     },
     {
       "tag": "创意",
-      "score": 1.820943,
+      "score": 1.774074,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -767,7 +953,7 @@
     },
     {
       "tag": "IP形象",
-      "score": 1.762375,
+      "score": 1.717014,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -800,7 +986,7 @@
     },
     {
       "tag": "暖色调",
-      "score": 1.708765,
+      "score": 1.664784,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -829,7 +1015,7 @@
     },
     {
       "tag": "花朵",
-      "score": 1.558452,
+      "score": 1.518339,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -862,7 +1048,7 @@
     },
     {
       "tag": "少女",
-      "score": 1.3847,
+      "score": 1.34906,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -895,7 +1081,7 @@
     },
     {
       "tag": "留白构图",
-      "score": 1.372895,
+      "score": 1.337559,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -920,7 +1106,7 @@
     },
     {
       "tag": "海绵宝宝",
-      "score": 1.363043,
+      "score": 1.327961,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -953,7 +1139,7 @@
     },
     {
       "tag": "夜色",
-      "score": 1.305073,
+      "score": 1.271482,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -982,7 +1168,7 @@
     },
     {
       "tag": "柔光人像",
-      "score": 1.198286,
+      "score": 1.167444,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1007,7 +1193,7 @@
     },
     {
       "tag": "彩色玻璃",
-      "score": 1.180819,
+      "score": 1.150427,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1032,7 +1218,7 @@
     },
     {
       "tag": "哥特风",
-      "score": 1.180819,
+      "score": 1.150427,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1057,7 +1243,7 @@
     },
     {
       "tag": "长发少女",
-      "score": 1.180819,
+      "score": 1.150427,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1077,192 +1263,6 @@
         {
           "thumbnail": "/thumbnail/mobile/人像/插画/image_%E8%92%82%E6%B3%95%E8%BF%99%E5%BC%A0%E8%84%B8%E9%85%8D%E5%A9%9A%E7%BA%B1%E4%B9%9F%E6%98%AF%E9%99%8D%E7%BB%B4%E6%89%93%E5%87%BB%7C%7C..._4.webp",
           "cdnTag": "v1.5.0"
-        }
-      ]
-    },
-    {
-      "tag": "海滩",
-      "score": 1.178999,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 6,
-      "latestCreatedAt": "2026-10-13T07:21:53.023Z",
-      "series": [
-        "mobile"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E4%BA%BA%E5%83%8F-%E5%A4%8F%E6%97%A5-%E5%A4%A7%E6%B5%B7.webp",
-          "cdnTag": "v1.4.67"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092505_926.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092625_478.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_085530_928.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/动漫/海绵宝宝/640%20(2).webp",
-          "cdnTag": "v1.4.63"
-        }
-      ]
-    },
-    {
-      "tag": "二次元",
-      "score": 1.16924,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 6,
-      "latestCreatedAt": "2026-10-11T01:53:44.861Z",
-      "series": [
-        "mobile"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091654_921.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091812_486.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092333_289.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_090542_911.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_090634_004.webp",
-          "cdnTag": "v1.4.64"
-        }
-      ]
-    },
-    {
-      "tag": "文字",
-      "score": 1.041984,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 4,
-      "latestCreatedAt": "2026-11-17T00:41:03.974Z",
-      "series": [
-        "mobile"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/mobile/创意/文字/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193710_304.webp",
-          "cdnTag": "v1.5.19"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/创意/文字/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091740_236.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/创意/文字/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091845_758.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/创意/文字/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-07-21_190947_521.webp",
-          "cdnTag": "v1.4.63"
-        }
-      ]
-    },
-    {
-      "tag": "背影",
-      "score": 1.034965,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 3,
-      "latestCreatedAt": "2026-11-17 00:45:20",
-      "series": [
-        "mobile"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/mobile/人像/氛围感/0.webp",
-          "cdnTag": "v1.5.19"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E4%B8%B8%E5%AD%90%E5%A4%B4-%E5%A5%BD%E8%BA%AB%E6%9D%90-%E6%88%B7%E5%A4%96.webp",
-          "cdnTag": "v1.4.96"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091310_304.webp",
-          "cdnTag": "v1.4.64"
-        }
-      ]
-    },
-    {
-      "tag": "黑丝",
-      "score": 0.994954,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 5,
-      "latestCreatedAt": "2026-10-13T07:21:53.023Z",
-      "series": [
-        "mobile"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E4%BA%BA%E5%83%8F-%E5%86%B7%E8%89%B3-%E5%BE%A1%E5%A7%90.webp",
-          "cdnTag": "v1.4.67"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E4%BB%B0%E8%A7%92-%E5%A5%B3%E7%94%9F-%E7%81%B0%E8%89%B2%E7%9F%AD%E8%A3%A4.webp",
-          "cdnTag": "v1.4.67"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092754_366.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092814_436.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_085610_803.webp",
-          "cdnTag": "v1.4.64"
-        }
-      ]
-    },
-    {
-      "tag": "月光",
-      "score": 0.98466,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 5,
-      "latestCreatedAt": "2026-10-13T07:21:53.023Z",
-      "series": [
-        "mobile"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%A5%BD%E8%BA%AB%E6%9D%90-%E5%AF%B9%E9%95%9C%E8%87%AA%E6%8B%8D.webp",
-          "cdnTag": "v1.4.67"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091812_486.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092706_925.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091222_090.webp",
-          "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091310_304.webp",
-          "cdnTag": "v1.4.64"
         }
       ]
     }
