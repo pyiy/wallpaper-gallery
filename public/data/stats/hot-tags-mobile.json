@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T23:44:36.421Z",
+  "generatedAt": "2026-12-22T22:17:01.076Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-22T23:44:36.421Z",
+  "windowStart": "2026-09-23T22:17:01.076Z",
   "series": "mobile",
   "total": 400,
   "tags": [
     {
       "tag": "人像",
-      "score": 29.311454,
+      "score": 28.68226,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 109,
@@ -41,7 +41,7 @@
     },
     {
       "tag": "清新",
-      "score": 11.680008,
+      "score": 11.429288,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 51,
@@ -74,7 +74,7 @@
     },
     {
       "tag": "魅力",
-      "score": 8.014653,
+      "score": 7.842612,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 34,
@@ -107,7 +107,7 @@
     },
     {
       "tag": "长发",
-      "score": 7.259799,
+      "score": 7.103961,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 27,
@@ -140,7 +140,7 @@
     },
     {
       "tag": "风景",
-      "score": 5.085195,
+      "score": 4.976037,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 16,
@@ -173,7 +173,7 @@
     },
     {
       "tag": "雷电将军",
-      "score": 4.927202,
+      "score": 4.821436,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -206,7 +206,7 @@
     },
     {
       "tag": "游戏",
-      "score": 4.927202,
+      "score": 4.821436,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -239,7 +239,7 @@
     },
     {
       "tag": "原神",
-      "score": 4.927202,
+      "score": 4.821436,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -272,7 +272,7 @@
     },
     {
       "tag": "插画",
-      "score": 4.768735,
+      "score": 4.66637,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 17,
@@ -305,7 +305,7 @@
     },
     {
       "tag": "阳光",
-      "score": 4.605944,
+      "score": 4.507074,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 24,
@@ -338,7 +338,7 @@
     },
     {
       "tag": "氛围感",
-      "score": 4.069646,
+      "score": 3.982288,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 11,
@@ -371,7 +371,7 @@
     },
     {
       "tag": "优雅",
-      "score": 3.837986,
+      "score": 3.755601,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 19,
@@ -404,7 +404,7 @@
     },
     {
       "tag": "明星",
-      "score": 3.756926,
+      "score": 3.676281,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -437,7 +437,7 @@
     },
     {
       "tag": "动漫",
-      "score": 3.226536,
+      "score": 3.157276,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 17,
@@ -470,7 +470,7 @@
     },
     {
       "tag": "治愈系",
-      "score": 3.120971,
+      "score": 3.053977,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -503,7 +503,7 @@
     },
     {
       "tag": "二次元",
-      "score": 3.110026,
+      "score": 3.043267,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -536,7 +536,7 @@
     },
     {
       "tag": "花卉",
-      "score": 3.054634,
+      "score": 2.989064,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -569,7 +569,7 @@
     },
     {
       "tag": "夏日",
-      "score": 2.656703,
+      "score": 2.599675,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 14,
@@ -602,7 +602,7 @@
     },
     {
       "tag": "夜晚",
-      "score": 2.478177,
+      "score": 2.424981,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 13,
@@ -635,7 +635,7 @@
     },
     {
       "tag": "萌宠",
-      "score": 2.476184,
+      "score": 2.42303,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -668,7 +668,7 @@
     },
     {
       "tag": "黑色蕾丝",
-      "score": 2.300854,
+      "score": 2.251464,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 6,
@@ -701,7 +701,7 @@
     },
     {
       "tag": "紫发紫瞳",
-      "score": 1.970881,
+      "score": 1.928574,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 2,
@@ -722,7 +722,7 @@
     },
     {
       "tag": "黑丝",
-      "score": 1.954786,
+      "score": 1.912825,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 6,
@@ -755,7 +755,7 @@
     },
     {
       "tag": "可爱",
-      "score": 1.898055,
+      "score": 1.857311,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 10,
@@ -788,7 +788,7 @@
     },
     {
       "tag": "清新人像",
-      "score": 1.862927,
+      "score": 1.822938,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -821,7 +821,7 @@
     },
     {
       "tag": "樱花",
-      "score": 1.840994,
+      "score": 1.801476,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -854,7 +854,7 @@
     },
     {
       "tag": "自然光",
-      "score": 1.826765,
+      "score": 1.787552,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -887,7 +887,7 @@
     },
     {
       "tag": "微笑",
-      "score": 1.794944,
+      "score": 1.756414,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -920,7 +920,7 @@
     },
     {
       "tag": "创意",
-      "score": 1.774074,
+      "score": 1.735993,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -953,7 +953,7 @@
     },
     {
       "tag": "IP形象",
-      "score": 1.717014,
+      "score": 1.680157,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 5,
@@ -986,7 +986,7 @@
     },
     {
       "tag": "暖色调",
-      "score": 1.664784,
+      "score": 1.629048,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -1015,7 +1015,7 @@
     },
     {
       "tag": "花朵",
-      "score": 1.518339,
+      "score": 1.485747,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -1048,7 +1048,7 @@
     },
     {
       "tag": "少女",
-      "score": 1.34906,
+      "score": 1.320102,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -1081,7 +1081,7 @@
     },
     {
       "tag": "留白构图",
-      "score": 1.337559,
+      "score": 1.308847,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1106,7 +1106,7 @@
     },
     {
       "tag": "海绵宝宝",
-      "score": 1.327961,
+      "score": 1.299455,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -1139,7 +1139,7 @@
     },
     {
       "tag": "夜色",
-      "score": 1.271482,
+      "score": 1.244189,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -1168,7 +1168,7 @@
     },
     {
       "tag": "柔光人像",
-      "score": 1.167444,
+      "score": 1.142384,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1193,7 +1193,7 @@
     },
     {
       "tag": "彩色玻璃",
-      "score": 1.150427,
+      "score": 1.125732,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1218,7 +1218,7 @@
     },
     {
       "tag": "哥特风",
-      "score": 1.150427,
+      "score": 1.125732,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1243,7 +1243,7 @@
     },
     {
       "tag": "长发少女",
-      "score": 1.150427,
+      "score": 1.125732,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 3,
