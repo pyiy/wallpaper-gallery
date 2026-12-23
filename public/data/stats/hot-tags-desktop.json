@@ -1,187 +1,199 @@
 {
-  "generatedAt": "2026-12-22T22:17:01.076Z",
+  "generatedAt": "2026-12-23T22:05:16.351Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-23T22:17:01.076Z",
+  "windowStart": "2026-09-24T22:05:16.351Z",
   "series": "desktop",
-  "total": 1834,
+  "total": 1935,
   "tags": [
     {
       "tag": "插画",
-      "score": 121.312493,
+      "score": 129.381915,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 215,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 226,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-22_34950-8fc744f2-ba3-mxwz5vjkkkjkxz58vh.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171855_4803_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-22_35886-8fc744f2-ba3-mxwz5vgb4gwn8cgr1mk.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171907_4805_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-25_34940-8fc744f2-ba3-mxwz5v7ans0m88sk9vn.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/插画/国风/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223172005_4816_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-27_34958-8fc744f2-ba3-mxwz5uri45t2tjym7ps.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/动漫/插画/2025-05-11_36491-b8b97739-2c0-mxwzinxv0sj37wno5o.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-30_35842-8fc744f2-ba3-mxwz5ua4wo79qw0m76l.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         }
       ]
     },
     {
       "tag": "人像",
-      "score": 102.932031,
+      "score": 115.401813,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 182,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 197,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/desktop/人像/清新/2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171835_4800_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-05-25_36191-8fc744f2-ba3-mxwz5v4558g6pt56f9o.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171841_4801_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-30_37241-8fc744f2-ba3-mxwz5ufc5t4w5i1ch2.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171849_4802_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164305_4567_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171855_4803_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164309_4568_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171911_4806_71.webp",
+          "cdnTag": "v1.5.74"
         }
       ]
     },
     {
       "tag": "动漫",
-      "score": 76.73159,
+      "score": 85.811031,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 142,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 153,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-24_35065-8fc744f2-ba3-mxwz5vahnxynxo6e9k.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171824_4798_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-26_35262-8fc744f2-ba3-mxwz5ux592ep4mger8.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171831_4799_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/初音未来/2025-05-30_36908-8fc744f2-ba3-mxwz5ucaifqyrppvu4.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223172000_4815_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164301_4566_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164327_4574_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/动漫/插画/2025-05-11_36491-b8b97739-2c0-mxwzinxv0sj37wno5o.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         }
       ]
     },
     {
       "tag": "国风",
-      "score": 55.610098,
+      "score": 58.29608,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 96,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 100,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
+          "thumbnail": "/thumbnail/desktop/人像/国风/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171932_4810_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/国风/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171943_4812_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/国风/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223172005_4816_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-17_37297-b8b97739-2c0-mxwzin4u60lww749end.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
           "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-22_35886-8fc744f2-ba3-mxwz5vgb4gwn8cgr1mk.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-25_34940-8fc744f2-ba3-mxwz5v7ans0m88sk9vn.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-27_34958-8fc744f2-ba3-mxwz5uri45t2tjym7ps.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-31_35893-8fc744f2-ba3-mxwz5u40comc6a9yimf.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-06-01_37238-8fc744f2-ba3-mxwz5u07qdlbrqbj3pe.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
         }
       ]
     },
     {
       "tag": "二次元",
-      "score": 49.144358,
+      "score": 56.885387,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 93,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 102,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-24_35065-8fc744f2-ba3-mxwz5vahnxynxo6e9k.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171824_4798_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-26_35262-8fc744f2-ba3-mxwz5ux592ep4mger8.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171831_4799_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164301_4566_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223172000_4815_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164327_4574_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164333_4576_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-11_37221-b8b97739-2c0-mxwzinvjx32ms9u17so.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         }
       ]
     },
     {
       "tag": "风景",
-      "score": 37.17347,
+      "score": 39.282752,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 71,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 74,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/风景/建筑/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171902_4804_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/海滨/2025-05-15_37174-b8b97739-2c0-mxwzini77kcimvy7vaw.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/海滨/2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
         {
           "thumbnail": "/thumbnail/desktop/风景/建筑/2025-05-26_34993-8fc744f2-ba3-mxwz5v0fipnehiyq4dh.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
@@ -189,98 +201,127 @@
         {
           "thumbnail": "/thumbnail/desktop/风景/湖泊/2025-05-26_35779-8fc744f2-ba3-mxwz5uu2pzy4on04i28.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-05-27_35030-8fc744f2-ba3-mxwz5up2zw3s50jc5x.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/花卉/2025-05-27_36738-8fc744f2-ba3-mxwz5ul4qtd9g6hw9bq.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-06-04_35302.webp",
-          "cdnTag": "v1.5.67"
         }
       ]
     },
     {
       "tag": "氛围感",
-      "score": 35.751575,
+      "score": 38.88747,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 67,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 71,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171841_4801_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171849_4802_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171924_4809_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
           "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-05-25_36191-8fc744f2-ba3-mxwz5v4558g6pt56f9o.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-13_35022.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-24_35822.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-24_36060.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-07-14_36809.webp",
-          "cdnTag": "v1.5.54"
         }
       ]
     },
     {
       "tag": "场景",
-      "score": 35.414952,
+      "score": 38.545787,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 65,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 69,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
+          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171907_4805_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-15_36403-b8b97739-2c0-mxwzinkul8lzsizwki.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-17_36248-b8b97739-2c0-mxwzincvr2588hwnsvq.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
           "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-22_34950-8fc744f2-ba3-mxwz5vjkkkjkxz58vh.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+        }
+      ]
+    },
+    {
+      "tag": "氛围感人像",
+      "score": 31.547665,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 54,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171841_4801_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-30_35842-8fc744f2-ba3-mxwz5ua4wo79qw0m76l.webp",
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171849_4802_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171924_4809_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-05-25_36191-8fc744f2-ba3-mxwz5v4558g6pt56f9o.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164330_4575_71.webp",
-          "cdnTag": "v1.5.68"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164342_4579_71.webp",
-          "cdnTag": "v1.5.68"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164345_4580_71.webp",
-          "cdnTag": "v1.5.68"
         }
       ]
     },
     {
       "tag": "国风插画",
-      "score": 28.869072,
+      "score": 30.184785,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 50,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 52,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/插画/国风/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223172005_4816_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-17_37297-b8b97739-2c0-mxwzin4u60lww749end.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
         {
           "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-22_35886-8fc744f2-ba3-mxwz5vgb4gwn8cgr1mk.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
@@ -292,61 +333,24 @@
         {
           "thumbnail": "/thumbnail/desktop/插画/国风/2025-05-31_35893-8fc744f2-ba3-mxwz5u40comc6a9yimf.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-06-01_37238-8fc744f2-ba3-mxwz5u07qdlbrqbj3pe.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/国风/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164320_4572_71.webp",
-          "cdnTag": "v1.5.68"
-        }
-      ]
-    },
-    {
-      "tag": "氛围感人像",
-      "score": 28.241626,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 50,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-05-25_36191-8fc744f2-ba3-mxwz5v4558g6pt56f9o.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-13_35022.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-24_35822.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-24_36060.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-07-14_36809.webp",
-          "cdnTag": "v1.5.54"
         }
       ]
     },
     {
       "tag": "游戏",
-      "score": 24.582118,
+      "score": 25.006901,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 39,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 40,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/游戏/崩坏/2025-05-16_36803-b8b97739-2c0-mxwzinfv9z5bvdpah4t.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
         {
           "thumbnail": "/thumbnail/desktop/游戏/原神/2025-05-23_36021-8fc744f2-ba3-mxwz5vdqv0zk2r3pe9h.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
@@ -362,24 +366,28 @@
         {
           "thumbnail": "/thumbnail/desktop/游戏/原神/2025-06-16_36557.webp",
           "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/游戏/英雄联盟/2025-06-17_37168.webp",
-          "cdnTag": "v1.5.67"
         }
       ]
     },
     {
       "tag": "清新",
-      "score": 17.052666,
+      "score": 18.642433,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 32,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 34,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171917_4808_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171937_4811_71.webp",
+          "cdnTag": "v1.5.74"
+        },
         {
           "thumbnail": "/thumbnail/desktop/人像/清新/2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
@@ -391,28 +399,28 @@
         {
           "thumbnail": "/thumbnail/desktop/人像/清新/2025-06-19_35253.webp",
           "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/清新/2025-07-02_36030.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/清新/2025-07-27_38723.webp",
-          "cdnTag": "v1.5.53"
         }
       ]
     },
     {
       "tag": "国风人像",
-      "score": 16.299852,
+      "score": 17.906675,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 28,
-      "latestCreatedAt": "2026-12-11T06:16:14.961Z",
+      "wallpaperCount": 30,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/人像/国风/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171932_4810_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/国风/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171943_4812_71.webp",
+          "cdnTag": "v1.5.74"
+        },
         {
           "thumbnail": "/thumbnail/desktop/人像/国风/2025-07-06_36155.webp",
           "cdnTag": "v1.5.54"
@@ -424,28 +432,61 @@
         {
           "thumbnail": "/thumbnail/desktop/人像/国风/2025-08-14_37749.webp",
           "cdnTag": "v1.5.44"
+        }
+      ]
+    },
+    {
+      "tag": "银发少女",
+      "score": 16.598297,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 27,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223172000_4815_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/国风/2025-08-28_37946.webp",
-          "cdnTag": "v1.5.44"
+          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/国风/2025-08-30_37980.webp",
-          "cdnTag": "v1.5.43"
+          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-21_35899-b8b97739-2c0-mxwzimlhfxir1omxd1r.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-30_37241-8fc744f2-ba3-mxwz5ufc5t4w5i1ch2.webp",
+          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164305_4567_71.webp",
+          "cdnTag": "v1.5.68"
         }
       ]
     },
     {
       "tag": "清新人像",
-      "score": 14.71909,
+      "score": 16.361727,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 26,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 28,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171917_4808_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171937_4811_71.webp",
+          "cdnTag": "v1.5.74"
+        },
         {
           "thumbnail": "/thumbnail/desktop/人像/清新/2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
@@ -457,53 +498,45 @@
         {
           "thumbnail": "/thumbnail/desktop/人像/清新/2025-07-02_36030.webp",
           "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/清新/2025-07-27_38723.webp",
-          "cdnTag": "v1.5.53"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/清新/2025-10-08_38576.webp",
-          "cdnTag": "v1.5.40"
         }
       ]
     },
     {
-      "tag": "银发少女",
-      "score": 13.963165,
+      "tag": "魅力",
+      "score": 13.590727,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 24,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 23,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-30_37241-8fc744f2-ba3-mxwz5ufc5t4w5i1ch2.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171835_4800_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164305_4567_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171911_4806_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164353_4582_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171949_4813_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164413_4588_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171954_4814_71.webp",
+          "cdnTag": "v1.5.74"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216185044_4598_71.webp",
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164322_4573_71.webp",
           "cdnTag": "v1.5.68"
         }
       ]
     },
     {
       "tag": "二次元插画",
-      "score": 12.859193,
+      "score": 12.567856,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 21,
@@ -536,7 +569,7 @@
     },
     {
       "tag": "自然",
-      "score": 12.557216,
+      "score": 12.272721,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 28,
@@ -568,16 +601,53 @@
       ]
     },
     {
-      "tag": "蓝天白云",
-      "score": 11.147194,
+      "tag": "治愈系",
+      "score": 12.173703,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 21,
-      "latestCreatedAt": "2026-12-21T07:21:20.456Z",
+      "wallpaperCount": 17,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-11_37221-b8b97739-2c0-mxwzinvjx32ms9u17so.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-20_35783-b8b97739-2c0-mxwzimo9cl0qt11elu.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/卡通/2025-05-20_35978-b8b97739-2c0-mxwzimqu5k461wl6xdk.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-05-21_36856-b8b97739-2c0-mxwzimgf1qhs32x736a.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        }
+      ]
+    },
+    {
+      "tag": "蓝天白云",
+      "score": 11.876357,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 22,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
         {
           "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164330_4575_71.webp",
           "cdnTag": "v1.5.68"
@@ -593,24 +663,24 @@
         {
           "thumbnail": "/thumbnail/desktop/插画/场景/2025-08-20_37833.webp",
           "cdnTag": "v1.5.44"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/卡通/2025-09-26_38379.webp",
-          "cdnTag": "v1.5.41"
         }
       ]
     },
     {
       "tag": "风光摄影",
-      "score": 10.429064,
+      "score": 11.174497,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 18,
-      "latestCreatedAt": "2026-12-21T06:03:49.295Z",
+      "wallpaperCount": 19,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/风景/海滨/2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
         {
           "thumbnail": "/thumbnail/desktop/风景/湖泊/2025-06-15_35859.webp",
           "cdnTag": "v1.5.67"
@@ -626,57 +696,28 @@
         {
           "thumbnail": "/thumbnail/desktop/风景/建筑/2025-07-08_35303.webp",
           "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/自然/2025-07-17_35255.webp",
-          "cdnTag": "v1.5.53"
-        }
-      ]
-    },
-    {
-      "tag": "魅力",
-      "score": 9.861938,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 19,
-      "latestCreatedAt": "2026-12-21T07:21:20.456Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164322_4573_71.webp",
-          "cdnTag": "v1.5.68"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164349_4581_71.webp",
-          "cdnTag": "v1.5.68"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/魅力/image_12.09%E8%BF%91%E6%9C%9F%E5%BF%99%E7%9A%84%E8%A6%81%E5%91%BD%E5%8F%AA%E8%83%BD%E6%8A%BD%E7%A9%BA%E5%81%9A..._0.webp",
-          "cdnTag": "v1.5.55"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/魅力/image_12.09%E8%BF%91%E6%9C%9F%E5%BF%99%E7%9A%84%E8%A6%81%E5%91%BD%E5%8F%AA%E8%83%BD%E6%8A%BD%E7%A9%BA%E5%81%9A..._2.webp",
-          "cdnTag": "v1.5.55"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/魅力/2025-08-22_37857.webp",
-          "cdnTag": "v1.5.44"
         }
       ]
     },
     {
       "tag": "卡通",
-      "score": 9.322109,
+      "score": 11.074333,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 18,
-      "latestCreatedAt": "2026-12-21T06:03:49.295Z",
+      "wallpaperCount": 20,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/动漫/卡通/2025-05-19_38010-b8b97739-2c0-mxwzimwgtuwbipk87ma.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/卡通/2025-05-20_35978-b8b97739-2c0-mxwzimqu5k461wl6xdk.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
         {
           "thumbnail": "/thumbnail/desktop/动漫/卡通/2025-06-20_37112.webp",
           "cdnTag": "v1.5.67"
@@ -688,20 +729,78 @@
         {
           "thumbnail": "/thumbnail/desktop/插画/卡通/2025-07-24_37605.webp",
           "cdnTag": "v1.5.53"
+        }
+      ]
+    },
+    {
+      "tag": "冷色调",
+      "score": 9.967671,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 17,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/卡通/2025-09-26_38379.webp",
+          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-21_35899-b8b97739-2c0-mxwzimlhfxir1omxd1r.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/花卉/2025-05-27_36738-8fc744f2-ba3-mxwz5ul4qtd9g6hw9bq.webp",
+          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-13_35022.webp",
+          "cdnTag": "v1.5.67"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/自然/2025-07-03_35980.webp",
+          "cdnTag": "v1.5.54"
+        }
+      ]
+    },
+    {
+      "tag": "长发女子",
+      "score": 8.781549,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 15,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171949_4813_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164349_4581_71.webp",
+          "cdnTag": "v1.5.68"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-24_36060.webp",
+          "cdnTag": "v1.5.54"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-09-24_38333.webp",
           "cdnTag": "v1.5.41"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/卡通/2025-11-01_39898.webp",
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-10-08_38571.webp",
           "cdnTag": "v1.5.40"
         }
       ]
     },
     {
       "tag": "原神",
-      "score": 8.819444,
+      "score": 8.619632,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 14,
@@ -734,7 +833,7 @@
     },
     {
       "tag": "三维渲染",
-      "score": 8.748767,
+      "score": 8.550556,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 15,
@@ -766,74 +865,41 @@
       ]
     },
     {
-      "tag": "冷色调",
-      "score": 8.189794,
+      "tag": "治愈系插画",
+      "score": 8.199468,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 15,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 12,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/desktop/风景/花卉/2025-05-27_36738-8fc744f2-ba3-mxwz5ul4qtd9g6hw9bq.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-17_36248-b8b97739-2c0-mxwzincvr2588hwnsvq.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-13_35022.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/自然/2025-07-03_35980.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/动漫/二次元/2025-07-19_36056.webp",
-          "cdnTag": "v1.5.53"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/国风/2025-08-30_37981.webp",
-          "cdnTag": "v1.5.43"
-        }
-      ]
-    },
-    {
-      "tag": "长发女子",
-      "score": 7.974155,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 14,
-      "latestCreatedAt": "2026-12-21T07:21:20.456Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/人像/魅力/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164349_4581_71.webp",
+          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164330_4575_71.webp",
           "cdnTag": "v1.5.68"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-24_36060.webp",
-          "cdnTag": "v1.5.54"
+          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164345_4580_71.webp",
+          "cdnTag": "v1.5.68"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-09-24_38333.webp",
-          "cdnTag": "v1.5.41"
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-06-09_35785.webp",
+          "cdnTag": "v1.5.67"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-10-08_38571.webp",
-          "cdnTag": "v1.5.40"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/清新/2025-10-12_38678.webp",
-          "cdnTag": "v1.5.40"
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-06-16_36146.webp",
+          "cdnTag": "v1.5.67"
         }
       ]
     },
     {
       "tag": "创意",
-      "score": 7.74511,
+      "score": 7.569638,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 18,
@@ -865,8 +931,41 @@
       ]
     },
     {
+      "tag": "建筑",
+      "score": 7.480929,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 9,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/风景/建筑/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171902_4804_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-05-26_34993-8fc744f2-ba3-mxwz5v0fipnehiyq4dh.webp",
+          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-05-27_35030-8fc744f2-ba3-mxwz5up2zw3s50jc5x.webp",
+          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-06-04_35302.webp",
+          "cdnTag": "v1.5.67"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-06-15_35106.webp",
+          "cdnTag": "v1.5.67"
+        }
+      ]
+    },
+    {
       "tag": "古装女子",
-      "score": 7.639848,
+      "score": 7.466761,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 14,
@@ -898,8 +997,41 @@
       ]
     },
     {
+      "tag": "奇幻插画",
+      "score": 7.438158,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 10,
+      "latestCreatedAt": "2026-12-23T09:36:19.695Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261223171855_4803_71.webp",
+          "cdnTag": "v1.5.74"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-22_34950-8fc744f2-ba3-mxwz5vjkkkjkxz58vh.webp",
+          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164309_4568_71.webp",
+          "cdnTag": "v1.5.68"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164342_4579_71.webp",
+          "cdnTag": "v1.5.68"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164353_4582_71.webp",
+          "cdnTag": "v1.5.68"
+        }
+      ]
+    },
+    {
       "tag": "柔光摄影",
-      "score": 7.480484,
+      "score": 7.311007,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 13,
@@ -931,74 +1063,8 @@
       ]
     },
     {
-      "tag": "治愈系",
-      "score": 7.433556,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 12,
-      "latestCreatedAt": "2026-12-21T06:10:23.929Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-06-12_35784.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/创意/2025-06-13_34953.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-06-18_34954.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/IP形象/线条小狗/2025-06-23_35818.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-08-15_37770.webp",
-          "cdnTag": "v1.5.44"
-        }
-      ]
-    },
-    {
-      "tag": "治愈系插画",
-      "score": 7.385071,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 11,
-      "latestCreatedAt": "2026-12-21T07:21:20.456Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164330_4575_71.webp",
-          "cdnTag": "v1.5.68"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164345_4580_71.webp",
-          "cdnTag": "v1.5.68"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-06-09_35785.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-06-16_36146.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-06-20_37004.webp",
-          "cdnTag": "v1.5.67"
-        }
-      ]
-    },
-    {
       "tag": "长发",
-      "score": 7.377697,
+      "score": 7.210549,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 14,
@@ -1031,7 +1097,7 @@
     },
     {
       "tag": "场景插画",
-      "score": 7.108665,
+      "score": 6.947612,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 15,
@@ -1064,7 +1130,7 @@
     },
     {
       "tag": "卡通插画",
-      "score": 6.710187,
+      "score": 6.558162,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 13,
@@ -1096,41 +1162,8 @@
       ]
     },
     {
-      "tag": "建筑",
-      "score": 6.643385,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 8,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-05-26_34993-8fc744f2-ba3-mxwz5v0fipnehiyq4dh.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-05-27_35030-8fc744f2-ba3-mxwz5up2zw3s50jc5x.webp",
-          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-06-04_35302.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-06-15_35106.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/风景/建筑/2025-06-25_35000.webp",
-          "cdnTag": "v1.5.54"
-        }
-      ]
-    },
-    {
       "tag": "星空",
-      "score": 6.627217,
+      "score": 6.477072,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 13,
@@ -1163,7 +1196,7 @@
     },
     {
       "tag": "自然风光",
-      "score": 6.607578,
+      "score": 6.457877,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 17,
@@ -1195,41 +1228,74 @@
       ]
     },
     {
-      "tag": "奇幻插画",
-      "score": 6.599623,
+      "tag": "唯美插画",
+      "score": 6.277954,
       "views": 0,
       "downloads": 0,
-      "wallpaperCount": 9,
-      "latestCreatedAt": "2026-12-22T01:02:16.796Z",
+      "wallpaperCount": 8,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-22_34950-8fc744f2-ba3-mxwz5vjkkkjkxz58vh.webp",
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-30_37241-8fc744f2-ba3-mxwz5ufc5t4w5i1ch2.webp",
           "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164309_4568_71.webp",
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164333_4576_71.webp",
           "cdnTag": "v1.5.68"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/场景/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164342_4579_71.webp",
+          "thumbnail": "/thumbnail/desktop/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164413_4588_71.webp",
           "cdnTag": "v1.5.68"
         },
         {
-          "thumbnail": "/thumbnail/desktop/插画/人像/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261216164353_4582_71.webp",
-          "cdnTag": "v1.5.68"
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-06-12_35784.webp",
+          "cdnTag": "v1.5.67"
+        }
+      ]
+    },
+    {
+      "tag": "梦幻光影",
+      "score": 6.264387,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 8,
+      "latestCreatedAt": "2026-12-23T02:54:55.813Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/插画/人像/2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.webp",
+          "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/动漫/初音未来/2025-05-30_36908-8fc744f2-ba3-mxwz5ucaifqyrppvu4.webp",
+          "cdnTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/游戏/王者荣耀/2025-06-06_35027.webp",
+          "cdnTag": "v1.5.67"
         },
         {
           "thumbnail": "/thumbnail/desktop/插画/创意/2025-06-13_34953.webp",
+          "cdnTag": "v1.5.67"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/动漫/鬼灭之刃/2025-06-14_37073.webp",
           "cdnTag": "v1.5.67"
         }
       ]
     },
     {
       "tag": "日系动漫",
-      "score": 6.339747,
+      "score": 6.196115,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -1257,72 +1323,6 @@
         {
           "thumbnail": "/thumbnail/desktop/动漫/紫罗兰永恒花园/2025-08-25_37919.webp",
           "cdnTag": "v1.5.44"
-        }
-      ]
-    },
-    {
-      "tag": "动漫插画",
-      "score": 6.159817,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 11,
-      "latestCreatedAt": "2026-12-21T06:03:49.295Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/动漫/插画/2025-06-16_35981.webp",
-          "cdnTag": "v1.5.67"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/动漫/名侦探柯南/2025-07-03_36161.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/动漫/名侦探柯南/2025-07-15_36094.webp",
-          "cdnTag": "v1.5.54"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/动漫/插画/2025-09-13_38138.webp",
-          "cdnTag": "v1.5.43"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/动漫/新世纪福音战士/2025-09-29_38397.webp",
-          "cdnTag": "v1.5.41"
-        }
-      ]
-    },
-    {
-      "tag": "白鹿",
-      "score": 6.021103,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 14,
-      "latestCreatedAt": "2026-11-20T03:15:18.547Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-11-22_40261.webp",
-          "cdnTag": "v1.5.28"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-11-22_40264.webp",
-          "cdnTag": "v1.5.28"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/魅力/2025-11-22_40265.webp",
-          "cdnTag": "v1.5.28"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2026-02-24_41778.webp",
-          "cdnTag": "v1.5.27"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2026-02-26_41781.webp",
-          "cdnTag": "v1.5.27"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-22T22:16:46.558Z",
+  "exportedAt": "2026-12-23T22:05:04.992Z",
   "series": {
     "desktop": {
       "count": 1462,
@@ -51,7 +51,7 @@
       "legacyDownloads": 0
     },
     "bing": {
-      "count": 2760,
+      "count": 2761,
       "totalViews": 0,
       "totalDownloads": 0,
       "periodStartedAt": "2026-12-20T08:53:48.216505+00:00",
