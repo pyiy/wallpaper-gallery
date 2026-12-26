@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-25T22:03:25.405Z",
+  "exportedAt": "2026-12-26T21:02:57.459Z",
   "periodStartedAt": "2026-12-20T08:53:48.216505+00:00",
   "weekStart": "2026-12-21",
   "monthStart": "2026-12-01",
-  "rowCount": 2763,
+  "rowCount": 2764,
   "items": [
     {
       "asset_key": "bing:bing-2019-06-01.jpg",
@@ -35915,6 +35915,19 @@
     {
       "asset_key": "bing:bing-2026-12-25.jpg",
       "image_id": "bing-2026-12-25.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "bing:bing-2026-12-26.jpg",
+      "image_id": "bing-2026-12-26.jpg",
       "legacy_ambiguous": false,
       "views": 0,
       "downloads": 0,

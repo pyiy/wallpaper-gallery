@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-25T22:03:25.405Z",
+  "exportedAt": "2026-12-26T21:02:57.459Z",
   "series": {
     "desktop": {
-      "count": 1499,
+      "count": 1514,
       "totalViews": 2,
       "totalDownloads": 0,
       "periodStartedAt": "2026-12-20T08:53:48.216505+00:00",
@@ -15,7 +15,7 @@
       "legacyDownloads": 0
     },
     "mobile": {
-      "count": 982,
+      "count": 995,
       "totalViews": 0,
       "totalDownloads": 0,
       "periodStartedAt": "2026-12-20T08:53:48.216505+00:00",
@@ -51,7 +51,7 @@
       "legacyDownloads": 0
     },
     "bing": {
-      "count": 2763,
+      "count": 2764,
       "totalViews": 0,
       "totalDownloads": 0,
       "periodStartedAt": "2026-12-20T08:53:48.216505+00:00",
