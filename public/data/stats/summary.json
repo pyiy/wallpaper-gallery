@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-29T22:48:40.431Z",
+  "exportedAt": "2026-12-30T22:53:57.513Z",
   "series": {
     "desktop": {
       "count": 1547,
@@ -27,7 +27,7 @@
       "legacyDownloads": 0
     },
     "avatar": {
-      "count": 658,
+      "count": 664,
       "totalViews": 0,
       "totalDownloads": 0,
       "periodStartedAt": "2026-12-20T08:53:48.216505+00:00",
@@ -51,7 +51,7 @@
       "legacyDownloads": 0
     },
     "bing": {
-      "count": 2767,
+      "count": 2768,
       "totalViews": 0,
       "totalDownloads": 0,
       "periodStartedAt": "2026-12-20T08:53:48.216505+00:00",
