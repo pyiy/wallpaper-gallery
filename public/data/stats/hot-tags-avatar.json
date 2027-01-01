@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T22:52:32.026Z",
+  "generatedAt": "2027-01-01T22:52:49.894Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-10-02T22:52:32.026Z",
+  "windowStart": "2026-10-03T22:52:49.894Z",
   "series": "avatar",
   "total": 184,
   "tags": [
     {
       "tag": "人像",
-      "score": 11.778605,
+      "score": 11.509527,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 78,
@@ -41,7 +41,7 @@
     },
     {
       "tag": "甜妹",
-      "score": 7.248373,
+      "score": 7.082786,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 48,
@@ -74,7 +74,7 @@
     },
     {
       "tag": "萌宠",
-      "score": 6.863402,
+      "score": 6.70661,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 14,
@@ -107,7 +107,7 @@
     },
     {
       "tag": "猫咪",
-      "score": 6.712395,
+      "score": 6.559052,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 13,
@@ -140,7 +140,7 @@
     },
     {
       "tag": "橘白猫",
-      "score": 3.770227,
+      "score": 3.684097,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -169,7 +169,7 @@
     },
     {
       "tag": "萌宠摄影",
-      "score": 3.770227,
+      "score": 3.684097,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -198,7 +198,7 @@
     },
     {
       "tag": "治愈系",
-      "score": 3.770227,
+      "score": 3.684097,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -227,7 +227,7 @@
     },
     {
       "tag": "IP形象",
-      "score": 2.97897,
+      "score": 2.910916,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 12,
@@ -260,7 +260,7 @@
     },
     {
       "tag": "阳光",
-      "score": 2.567132,
+      "score": 2.508487,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 17,
@@ -293,7 +293,7 @@
     },
     {
       "tag": "水豚噜噜",
-      "score": 2.374939,
+      "score": 2.320684,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 8,
@@ -326,7 +326,7 @@
     },
     {
       "tag": "微笑",
-      "score": 2.265116,
+      "score": 2.213371,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 15,
@@ -359,7 +359,7 @@
     },
     {
       "tag": "氛围感",
-      "score": 2.114109,
+      "score": 2.065812,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 14,
@@ -392,7 +392,7 @@
     },
     {
       "tag": "温柔",
-      "score": 2.114109,
+      "score": 2.065812,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 14,
@@ -425,7 +425,7 @@
     },
     {
       "tag": "微信图片",
-      "score": 1.781204,
+      "score": 1.740513,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 6,
@@ -458,7 +458,7 @@
     },
     {
       "tag": "可爱",
-      "score": 1.661085,
+      "score": 1.623138,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 11,
@@ -491,7 +491,7 @@
     },
     {
       "tag": "背影",
-      "score": 1.510078,
+      "score": 1.47558,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 10,
@@ -524,7 +524,7 @@
     },
     {
       "tag": "温馨",
-      "score": 1.35907,
+      "score": 1.328022,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -557,7 +557,7 @@
     },
     {
       "tag": "长发",
-      "score": 1.35907,
+      "score": 1.328022,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -590,7 +590,7 @@
     },
     {
       "tag": "甜美",
-      "score": 1.35907,
+      "score": 1.328022,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -623,7 +623,7 @@
     },
     {
       "tag": "女孩",
-      "score": 1.35907,
+      "score": 1.328022,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -656,7 +656,7 @@
     },
     {
       "tag": "夏日",
-      "score": 1.35907,
+      "score": 1.328022,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -689,7 +689,7 @@
     },
     {
       "tag": "少女",
-      "score": 1.057054,
+      "score": 1.032906,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 7,
@@ -722,7 +722,7 @@
     },
     {
       "tag": "打哈欠",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -739,7 +739,7 @@
     },
     {
       "tag": "呆萌可爱",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -756,7 +756,7 @@
     },
     {
       "tag": "单眼眨眼",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -773,7 +773,7 @@
     },
     {
       "tag": "复古颗粒感",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -790,7 +790,7 @@
     },
     {
       "tag": "橘猫",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -807,7 +807,7 @@
     },
     {
       "tag": "颗粒感摄影",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -824,7 +824,7 @@
     },
     {
       "tag": "可爱萌宠",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -841,7 +841,7 @@
     },
     {
       "tag": "蓝色小鱼",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -858,7 +858,7 @@
     },
     {
       "tag": "毛绒帽",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -875,7 +875,7 @@
     },
     {
       "tag": "毛绒小鱼",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -892,7 +892,7 @@
     },
     {
       "tag": "眯眼",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -909,7 +909,7 @@
     },
     {
       "tag": "迷你墨镜",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -926,7 +926,7 @@
     },
     {
       "tag": "俏皮眨眼",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -943,7 +943,7 @@
     },
     {
       "tag": "趣味摄影",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -960,7 +960,7 @@
     },
     {
       "tag": "三花猫",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -977,7 +977,7 @@
     },
     {
       "tag": "笑脸鸡蛋",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -994,7 +994,7 @@
     },
     {
       "tag": "慵懒治愈",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -1011,7 +1011,7 @@
     },
     {
       "tag": "圆脸大眼",
-      "score": 0.942557,
+      "score": 0.921024,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
